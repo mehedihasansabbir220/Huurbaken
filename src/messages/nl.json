@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "siteName": "Huurbaken",
+    "tagline": "Wij kopen je verhuurde woning. De huurder blijft gewoon wonen."
+  },
+  "a11y": {
+    "skipLink": "Ga direct naar de inhoud",
+    "home": "Huurbaken – naar de homepage"
+  },
+  "nav": {
+    "label": "Hoofdmenu",
+    "howItWorks": "Werkwijze",
+    "whatWeBuy": "Wat wij kopen",
+    "about": "Over ons",
+    "faq": "Veelgestelde vragen",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "imprint": "Impressum"
+  },
+  "header": {
+    "cta": "Ontvang een bod",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "menuTitle": "Menu",
+    "language": "Taal",
+    "switchTo": "Bekijk deze pagina in het {language}"
+  },
+  "languages": {
+    "nl": "Nederlands",
+    "en": "Engels"
+  },
+  "stickyCta": {
+    "label": "Ontvang gratis een bod"
+  },
+  "footer": {
+    "tagline": "Het vaste baken voor eigenaren van verhuurd vastgoed. Wij kopen woningen en complexen met de huurder erin – eerlijk, snel en zonder kosten.",
+    "pages": "Pagina's",
+    "contact": "Contact",
+    "legal": "Juridisch",
+    "rights": "Alle rechten voorbehouden.",
+    "testData": "Fictief bedrijf – alle gegevens op deze website zijn testdata."
+  },
+  "pages": {
+    "home": { "title": "Verhuurde woning verkopen", "description": "Huurbaken koopt verhuurde woningen en complexen direct van de eigenaar. De huurder blijft wonen, jij betaalt geen kosten." },
+    "howItWorks": { "title": "Zo werkt het", "description": "In vier heldere stappen van eerste contact tot de notaris. Zonder bezichtigingen, zonder kosten." },
+    "whatWeBuy": { "title": "Wat wij kopen", "description": "Appartementen, eengezinswoningen, complexen en gemengd vastgoed – verhuurd, deels verhuurd of leeg." },
+    "about": { "title": "Over Huurbaken", "description": "Wie wij zijn, waar wij voor staan en waarom eigenaren ons vertrouwen." },
+    "faq": { "title": "Veelgestelde vragen", "description": "Antwoorden op de meest gestelde vragen over het verkopen van een verhuurde woning." },
+    "getAnOffer": { "title": "Vraag een vrijblijvend bod aan", "description": "Vul in drie korte stappen je gegevens in. Binnen 48 uur nemen wij contact met je op." },
+    "thankYou": { "title": "Bedankt voor je aanvraag", "description": "We hebben je gegevens ontvangen en nemen binnen 48 uur contact met je op." },
+    "contact": { "title": "Contact", "description": "Bel, mail of stuur ons een bericht. We helpen je graag verder." },
+    "privacy": { "title": "Privacyverklaring", "description": "Hoe Huurbaken met je persoonsgegevens omgaat." },
+    "imprint": { "title": "Impressum", "description": "Wettelijk verplichte bedrijfsgegevens van Huurbaken." }
+  }
+}

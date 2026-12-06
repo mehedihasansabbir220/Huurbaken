@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "siteName": "Huurbaken",
+    "tagline": "We buy your rented home. The tenant simply stays."
+  },
+  "a11y": {
+    "skipLink": "Skip to content",
+    "home": "Huurbaken – go to the homepage"
+  },
+  "nav": {
+    "label": "Main menu",
+    "howItWorks": "How it works",
+    "whatWeBuy": "What we buy",
+    "about": "About us",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "imprint": "Imprint"
+  },
+  "header": {
+    "cta": "Get an offer",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menuTitle": "Menu",
+    "language": "Language",
+    "switchTo": "View this page in {language}"
+  },
+  "languages": {
+    "nl": "Dutch",
+    "en": "English"
+  },
+  "stickyCta": {
+    "label": "Get a free offer"
+  },
+  "footer": {
+    "tagline": "A fixed point for owners of rented property. We buy homes and buildings with the tenants in place – fair, fast and free of charge.",
+    "pages": "Pages",
+    "contact": "Contact",
+    "legal": "Legal",
+    "rights": "All rights reserved.",
+    "testData": "Fictional company – all information on this website is test data."
+  },
+  "pages": {
+    "home": { "title": "Sell your rented property", "description": "Huurbaken buys rented homes and buildings directly from their owners. The tenant stays, and you pay no fees." },
+    "howItWorks": { "title": "How it works", "description": "Four clear steps from first contact to the notary. No viewings, no fees." },
+    "whatWeBuy": { "title": "What we buy", "description": "Apartments, houses, multi-unit buildings and mixed-use property – rented, partly rented or vacant." },
+    "about": { "title": "About Huurbaken", "description": "Who we are, what we stand for and why owners trust us." },
+    "faq": { "title": "Frequently asked questions", "description": "Answers to the most common questions about selling a rented home." },
+    "getAnOffer": { "title": "Request a free, no-obligation offer", "description": "Share your details in three short steps. We will contact you within 48 hours." },
+    "thankYou": { "title": "Thank you for your request", "description": "We have received your details and will contact you within 48 hours." },
+    "contact": { "title": "Contact", "description": "Call, email or send us a message. We are happy to help." },
+    "privacy": { "title": "Privacy policy", "description": "How Huurbaken handles your personal data." },
+    "imprint": { "title": "Imprint", "description": "Legally required company information for Huurbaken." }
+  }
+}

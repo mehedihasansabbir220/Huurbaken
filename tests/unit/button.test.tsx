@@ -7,7 +7,7 @@ describe('Button', () => {
   test('asChild renders the child link with primary (amber) styling and pill radius', () => {
     render(
       <Button asChild>
-        <a href="/x">Go</a>
+        <a href="#x">Go</a>
       </Button>,
     );
     const link = screen.getByRole('link', { name: 'Go' });
