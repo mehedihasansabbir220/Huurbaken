@@ -103,3 +103,12 @@ test.describe('layout shell', () => {
     expect(overflow).toBeLessThanOrEqual(0);
   });
 });
+
+test('pages send baseline security headers', async ({ request }) => {
+  const res = await request.get('/nl');
+  const h = res.headers();
+  expect(h['x-frame-options']).toBe('DENY');
+  expect(h['x-content-type-options']).toBe('nosniff');
+  expect(h['referrer-policy']).toBe('strict-origin-when-cross-origin');
+  expect(h['permissions-policy']).toContain('camera=()');
+});
