@@ -211,5 +211,193 @@
     "type": "Property type",
     "typePlaceholder": "Choose the type",
     "submit": "Request an offer"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "For owners of rented property",
+      "title": "Sell your rented home, <em>simply</em>",
+      "lead": "Huurbaken buys homes and buildings directly from their owners – with the tenants in place. No estate agent, no viewings, no fees.",
+      "ticks": {
+        "tenant": "Your tenant simply stays",
+        "fees": "No agent or selling fees",
+        "reply": "A reply within 48 hours"
+      },
+      "imageAlt": "Street with brick rental homes in Delft"
+    },
+    "trust": {
+      "label": "Huurbaken in numbers",
+      "items": {
+        "volume": {
+          "value": "€120M+",
+          "label": "in property purchased"
+        },
+        "reply": {
+          "value": "48 hrs",
+          "label": "until you hear from us"
+        },
+        "fees": {
+          "value": "€0",
+          "label": "in fees for the seller"
+        },
+        "owners": {
+          "value": "650+",
+          "label": "owners helped"
+        }
+      },
+      "note": "Figures are fictional test data."
+    },
+    "usps": {
+      "eyebrow": "Why Huurbaken",
+      "title": "Sell without disrupting your tenant",
+      "lead": "Selling a rented home on the open market is hard. We make it simple, for you and for your tenant.",
+      "items": {
+        "tenant": {
+          "title": "The tenant stays",
+          "text": "We take over the existing lease. Your tenant does not have to move and will hardly notice the sale."
+        },
+        "costs": {
+          "title": "No fees",
+          "text": "No agent commission, no staging, no valuation costs. What we offer is what you receive."
+        },
+        "fast": {
+          "title": "Fast and certain",
+          "text": "A written offer within a week. No financing condition – we buy with our own funds."
+        },
+        "personal": {
+          "title": "One point of contact",
+          "text": "You deal with the same person from start to finish. No call centre, no hand-offs."
+        }
+      }
+    },
+    "steps": {
+      "eyebrow": "How it works",
+      "title": "Four steps to the notary",
+      "lead": "Clear and predictable. At every step you know what happens and when.",
+      "items": {
+        "contact": {
+          "title": "You leave your details",
+          "text": "Fill in the form or call us. We will contact you within 48 hours."
+        },
+        "review": {
+          "title": "We assess the property",
+          "text": "Based on your details and the rental income. Usually one short visit is enough."
+        },
+        "offer": {
+          "title": "You receive an offer",
+          "text": "A free, written offer within a week. You decide in your own time."
+        },
+        "notary": {
+          "title": "Transfer at the notary",
+          "text": "You pick the date. The money is in your account right after the transfer."
+        }
+      },
+      "link": "See how it works in detail"
+    },
+    "buy": {
+      "eyebrow": "What we buy",
+      "title": "From a single apartment to a whole building",
+      "lead": "Rented, partly rented or vacant – in good condition or in need of repair.",
+      "items": {
+        "apartment": {
+          "title": "Apartments",
+          "text": "Single apartments or several in the same building.",
+          "alt": "Apartment buildings along a canal"
+        },
+        "house": {
+          "title": "Houses",
+          "text": "Terraced, semi-detached and detached houses.",
+          "alt": "Row of brick houses with blue shutters"
+        },
+        "multi_unit": {
+          "title": "Residential buildings",
+          "text": "Buildings with multiple units, including mixed tenancies.",
+          "alt": "Brick apartment building"
+        },
+        "mixed_use": {
+          "title": "Mixed-use property",
+          "text": "Homes above a shop or a business space on the ground floor.",
+          "alt": "Row of historic buildings with shops on the ground floor"
+        }
+      },
+      "link": "More about what we buy"
+    },
+    "testimonials": {
+      "eyebrow": "Experiences",
+      "title": "Owners who went before you",
+      "note": "Example stories – fictional, for illustration.",
+      "items": {
+        "a": {
+          "quote": "I didn't want to send my tenants away. With Huurbaken I didn't have to. Everything was arranged within three weeks.",
+          "name": "Marieke",
+          "place": "Utrecht – 2 apartments"
+        },
+        "b": {
+          "quote": "After my father passed away we inherited a rented property. Huurbaken guided us calmly and honestly through the whole process.",
+          "name": "Thomas",
+          "place": "Arnhem – house"
+        },
+        "c": {
+          "quote": "A clear offer, no hidden costs and always the same contact person. Exactly what I was looking for with my building.",
+          "name": "Petra",
+          "place": "Groningen – building with 8 units"
+        }
+      }
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Good to know",
+      "lead": "The questions owners ask us most often.",
+      "link": "See all questions"
+    },
+    "cta": {
+      "title": "Curious what your property is worth?",
+      "text": "Request a free offer. It costs you nothing and you are not committed to anything.",
+      "button": "Get a free offer",
+      "call": "Prefer to call?"
+    }
+  },
+  "faq": {
+    "items": {
+      "q1": {
+        "q": "Does my tenant have to move if I sell to Huurbaken?",
+        "a": "No. We buy the home with the existing lease. For your tenant only the landlord changes; the rent and terms stay the same."
+      },
+      "q2": {
+        "q": "What does it cost to sell to Huurbaken?",
+        "a": "Nothing. You pay no agent commission, no valuation costs and no selling costs. We cover the notary costs for the transfer."
+      },
+      "q3": {
+        "q": "How quickly will I receive an offer?",
+        "a": "We contact you within 48 hours of your request. You usually receive a written, no-obligation offer within a week."
+      },
+      "q4": {
+        "q": "How do you determine the price?",
+        "a": "We look at the location, the condition of the property, the rental income and comparable sales. You get a reasoned offer, so you can see exactly how we arrived at the price."
+      },
+      "q5": {
+        "q": "Do you also buy properties that need repairs?",
+        "a": "Yes. You don't have to fix or renovate anything. Our offer takes the condition of the property into account."
+      },
+      "q6": {
+        "q": "Do you buy if only part of the property is rented?",
+        "a": "Yes. We buy fully rented, partly rented and vacant properties."
+      },
+      "q7": {
+        "q": "Am I committed to anything when I request an offer?",
+        "a": "No. Requesting an offer is completely free of obligation. Only when you agree do we make arrangements for the sale."
+      },
+      "q8": {
+        "q": "Which regions do you buy in?",
+        "a": "We buy throughout the Netherlands and in the larger cities in Germany. Not sure? Leave your details and we will let you know quickly."
+      },
+      "q9": {
+        "q": "When will the money be in my account?",
+        "a": "Right after the transfer at the notary. You choose the transfer date yourself."
+      },
+      "q10": {
+        "q": "What happens to my data?",
+        "a": "We only use your details to contact you about your request. We never share them with third parties. Read more in our privacy policy."
+      }
+    }
   }
 }

@@ -211,5 +211,193 @@
     "type": "Type pand",
     "typePlaceholder": "Kies het type",
     "submit": "Bod aanvragen"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Voor eigenaren van verhuurd vastgoed",
+      "title": "Verkoop je verhuurde woning, <em>zonder gedoe</em>",
+      "lead": "Huurbaken koopt woningen en complexen direct van de eigenaar – met de huurder erin. Geen makelaar, geen bezichtigingen, geen kosten.",
+      "ticks": {
+        "tenant": "De huurder blijft gewoon wonen",
+        "fees": "Geen makelaars- of verkoopkosten",
+        "reply": "Binnen 48 uur een reactie"
+      },
+      "imageAlt": "Straat met bakstenen huurwoningen in Delft"
+    },
+    "trust": {
+      "label": "Huurbaken in cijfers",
+      "items": {
+        "volume": {
+          "value": "€ 120 mln+",
+          "label": "aan vastgoed aangekocht"
+        },
+        "reply": {
+          "value": "48 uur",
+          "label": "tot je een reactie hebt"
+        },
+        "fees": {
+          "value": "€ 0",
+          "label": "kosten voor de verkoper"
+        },
+        "owners": {
+          "value": "650+",
+          "label": "eigenaren geholpen"
+        }
+      },
+      "note": "Cijfers zijn fictieve testdata."
+    },
+    "usps": {
+      "eyebrow": "Waarom Huurbaken",
+      "title": "Verkopen zonder dat je huurder er last van heeft",
+      "lead": "Een verhuurde woning verkopen via de gewone markt is lastig. Wij maken het eenvoudig, voor jou én voor je huurder.",
+      "items": {
+        "tenant": {
+          "title": "De huurder blijft",
+          "text": "Wij nemen het huurcontract gewoon over. Je huurder hoeft niet te verhuizen en merkt weinig van de verkoop."
+        },
+        "costs": {
+          "title": "Geen kosten",
+          "text": "Geen makelaarscourtage, geen verkoopstyling, geen taxatiekosten. Wat we bieden, is wat je ontvangt."
+        },
+        "fast": {
+          "title": "Snel en zeker",
+          "text": "Binnen een week een schriftelijk bod. Geen financieringsvoorbehoud – wij kopen met eigen middelen."
+        },
+        "personal": {
+          "title": "Eén vast aanspreekpunt",
+          "text": "Je hebt van begin tot eind contact met dezelfde persoon. Geen callcenter, geen doorverwijzingen."
+        }
+      }
+    },
+    "steps": {
+      "eyebrow": "Zo werkt het",
+      "title": "In vier stappen naar de notaris",
+      "lead": "Helder en voorspelbaar. Je weet bij elke stap wat er gebeurt en wanneer.",
+      "items": {
+        "contact": {
+          "title": "Je laat je gegevens achter",
+          "text": "Vul het formulier in of bel ons. Binnen 48 uur nemen we contact met je op."
+        },
+        "review": {
+          "title": "Wij beoordelen het pand",
+          "text": "Op basis van je gegevens en de huurinkomsten. Meestal volstaat één kort bezoek."
+        },
+        "offer": {
+          "title": "Je ontvangt een bod",
+          "text": "Binnen een week een vrijblijvend, schriftelijk bod. Je beslist in alle rust."
+        },
+        "notary": {
+          "title": "Overdracht bij de notaris",
+          "text": "Jij kiest de datum. Het geld staat direct na de overdracht op je rekening."
+        }
+      },
+      "link": "Bekijk de werkwijze in detail"
+    },
+    "buy": {
+      "eyebrow": "Wat wij kopen",
+      "title": "Van één appartement tot een heel complex",
+      "lead": "Verhuurd, deels verhuurd of leeg – in goede staat of met achterstallig onderhoud.",
+      "items": {
+        "apartment": {
+          "title": "Appartementen",
+          "text": "Losse appartementen of meerdere in hetzelfde gebouw.",
+          "alt": "Appartementengebouwen aan een gracht"
+        },
+        "house": {
+          "title": "Eengezinswoningen",
+          "text": "Rijtjeshuizen, hoekwoningen en vrijstaande huizen.",
+          "alt": "Rij bakstenen woningen met blauwe luiken"
+        },
+        "multi_unit": {
+          "title": "Complexen",
+          "text": "Gebouwen met meerdere wooneenheden, ook met gemengde huurders.",
+          "alt": "Bakstenen appartementencomplex"
+        },
+        "mixed_use": {
+          "title": "Gemengd vastgoed",
+          "text": "Wonen boven een winkel of bedrijfsruimte op de begane grond.",
+          "alt": "Rij historische panden met winkels op de begane grond"
+        }
+      },
+      "link": "Meer over wat wij kopen"
+    },
+    "testimonials": {
+      "eyebrow": "Ervaringen",
+      "title": "Eigenaren gingen je voor",
+      "note": "Voorbeeldverhalen – fictief, ter illustratie.",
+      "items": {
+        "a": {
+          "quote": "Ik had geen zin om mijn huurders weg te sturen. Bij Huurbaken hoefde dat ook niet. Binnen drie weken was alles geregeld.",
+          "name": "Marieke",
+          "place": "Utrecht – 2 appartementen"
+        },
+        "b": {
+          "quote": "Na het overlijden van mijn vader erfden we een verhuurd pand. Huurbaken heeft ons rustig en eerlijk door het hele proces geleid.",
+          "name": "Thomas",
+          "place": "Arnhem – eengezinswoning"
+        },
+        "c": {
+          "quote": "Een helder bod, geen verborgen kosten en altijd dezelfde contactpersoon. Precies wat ik zocht voor mijn complex.",
+          "name": "Petra",
+          "place": "Groningen – complex met 8 woningen"
+        }
+      }
+    },
+    "faq": {
+      "eyebrow": "Veelgestelde vragen",
+      "title": "Goed om te weten",
+      "lead": "De vragen die eigenaren ons het vaakst stellen.",
+      "link": "Alle vragen bekijken"
+    },
+    "cta": {
+      "title": "Benieuwd wat je woning waard is?",
+      "text": "Vraag vrijblijvend een bod aan. Het kost je niets en je zit nergens aan vast.",
+      "button": "Gratis bod aanvragen",
+      "call": "Liever even bellen?"
+    }
+  },
+  "faq": {
+    "items": {
+      "q1": {
+        "q": "Moet mijn huurder verhuizen als ik aan Huurbaken verkoop?",
+        "a": "Nee. Wij kopen de woning met het bestaande huurcontract. Voor je huurder verandert alleen de verhuurder; de huurprijs en voorwaarden blijven gelijk."
+      },
+      "q2": {
+        "q": "Wat kost het om aan Huurbaken te verkopen?",
+        "a": "Niets. Je betaalt geen makelaarscourtage, geen taxatiekosten en geen verkoopkosten. De notariskosten voor de overdracht nemen wij voor onze rekening."
+      },
+      "q3": {
+        "q": "Hoe snel ontvang ik een bod?",
+        "a": "Binnen 48 uur na je aanvraag nemen we contact op. Meestal ontvang je binnen een week een schriftelijk, vrijblijvend bod."
+      },
+      "q4": {
+        "q": "Hoe bepalen jullie de prijs?",
+        "a": "We kijken naar de locatie, de staat van het pand, de huurinkomsten en vergelijkbare verkopen. Je krijgt een onderbouwd bod, zodat je precies ziet hoe we tot de prijs komen."
+      },
+      "q5": {
+        "q": "Kopen jullie ook panden met achterstallig onderhoud?",
+        "a": "Ja. Je hoeft niets op te knappen of te verbouwen. We houden in ons bod rekening met de staat van het pand."
+      },
+      "q6": {
+        "q": "Kopen jullie ook als maar een deel van het pand verhuurd is?",
+        "a": "Ja. We kopen volledig verhuurde, deels verhuurde en lege panden."
+      },
+      "q7": {
+        "q": "Zit ik ergens aan vast als ik een bod aanvraag?",
+        "a": "Nee. Een bod aanvragen is helemaal vrijblijvend. Pas als jij akkoord gaat, maken we afspraken over de koop."
+      },
+      "q8": {
+        "q": "In welke regio's kopen jullie?",
+        "a": "We kopen in heel Nederland en in de grotere steden in Duitsland. Twijfel je? Laat je gegevens achter, dan laten we het snel weten."
+      },
+      "q9": {
+        "q": "Wanneer staat het geld op mijn rekening?",
+        "a": "Direct na de overdracht bij de notaris. Jij kiest zelf de datum van de overdracht."
+      },
+      "q10": {
+        "q": "Wat gebeurt er met mijn gegevens?",
+        "a": "We gebruiken je gegevens alleen om contact met je op te nemen over je aanvraag. We delen ze nooit met derden. Lees meer in onze privacyverklaring."
+      }
+    }
   }
 }

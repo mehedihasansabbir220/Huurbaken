@@ -1,15 +1,27 @@
 import { setRequestLocale } from 'next-intl/server';
-import { Container } from '@/components/common/Container';
-import { PageStub } from '@/components/common/PageStub';
-import { QuickLeadForm } from '@/components/forms/QuickLeadForm';
+import { CtaBand } from '@/components/sections/CtaBand';
+import { FaqTeaser } from '@/components/sections/FaqTeaser';
+import { Hero } from '@/components/sections/Hero';
+import { Steps } from '@/components/sections/Steps';
+import { Testimonials } from '@/components/sections/Testimonials';
+import { TrustBar } from '@/components/sections/TrustBar';
+import { UspGrid } from '@/components/sections/UspGrid';
+import { WhatWeBuy } from '@/components/sections/WhatWeBuy';
 
-export default async function Page({ params }: PageProps<'/[locale]'>) {
+/** Section rhythm from docs/05-design-system.md §7. */
+export default async function HomePage({ params }: PageProps<'/[locale]'>) {
   const { locale } = await params;
   setRequestLocale(locale);
   return (
     <>
-      <PageStub page="home" />
-      <Container className="-mt-8 pb-20"><QuickLeadForm className="max-w-md" /></Container>
+      <Hero />
+      <TrustBar />
+      <UspGrid />
+      <Steps />
+      <WhatWeBuy />
+      <Testimonials />
+      <FaqTeaser />
+      <CtaBand />
     </>
   );
 }
