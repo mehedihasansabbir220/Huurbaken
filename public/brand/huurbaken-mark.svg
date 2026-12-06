@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t"><title id="t">Huurbaken</title>
+  <path data-part="house" d="M8 33 L32 13 L56 33 V58 H36.6 L34.3 47.6 A4.6 4.6 0 1 0 29.7 47.6 L27.4 58 H8 Z" fill="#0E2A3B"/>
+  <circle data-part="light" cx="32" cy="28.5" r="4.6" fill="#F4A83A"/>
+  <g data-part="rays" stroke="#F4A83A" stroke-width="3.2" stroke-linecap="round">
+    <line x1="32" y1="2.5" x2="32" y2="8"/><line x1="19.5" y1="6" x2="23.2" y2="10"/><line x1="44.5" y1="6" x2="40.8" y2="10"/>
+  </g>
+</svg>
