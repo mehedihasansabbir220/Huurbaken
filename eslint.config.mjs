@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Local agent workspace and test artifacts (git-ignored).
+    ".superpowers/**",
+    "test-results/**",
+    "playwright-report/**",
   ]),
 ]);
 
