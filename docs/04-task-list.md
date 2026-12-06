@@ -6,7 +6,7 @@
 
 **Architecture:** Next.js App Router, statically generated per locale via next-intl. The only server code is two Server Actions (`submitLead`, `submitContact`) that validate with shared Zod schemas, run an abuse guard, and hand off to a swappable `LeadNotifier` (Resend or console).
 
-**Tech Stack:** Next.js 15, React 19, TypeScript, Tailwind CSS v4, shadcn/ui (Radix), next-intl, Zod, React Hook Form, Resend, Vitest, Playwright, Vercel.
+**Tech Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS v4, shadcn/ui (Radix), next-intl, Zod, React Hook Form, Resend, Vitest, Playwright, Netlify.
 
 **Spec:** `docs/01-architecture.md`, `docs/02-brand-identity.md`, `docs/03-folder-structure.md`, `docs/05-design-system.md`
 
@@ -21,7 +21,7 @@
 - No horizontal scroll at 360px width; tap targets ≥ 44px.
 - All company data (address, phone, KvK/HRB, stats, testimonials) is fictional and marked as test data.
 - Never copy another company's name, logo, or copy.
-- Commit after every task; `main` auto-deploys to Vercel from Task 1 onward.
+- Commit after every task and push to `main` (github.com/mehedihasansabbir220/Huurbaken). Deploy to Netlify happens in Task 10.
 
 ## Review Focus
 
@@ -90,11 +90,10 @@ export async function submitContact(prev: ActionState, formData: FormData): Prom
 - [ ] **Step 2b:** `npx shadcn@latest init` (base color neutral, CSS variables on) → `components.json` and `src/lib/utils.ts` exist
 - [ ] **Step 3:** Write `tests/unit/smoke.test.ts`: `expect(1 + 1).toBe(2)`. Run `npm test` → PASS
 - [ ] **Step 4:** Run `npm run build && npm run lint` → both exit 0
-- [ ] **Step 5:** `git init`, commit `chore: scaffold next.js app with test tooling`, then `gh repo create huurbaken --public --source . --push`
-- [ ] **Step 6:** `vercel link` + `vercel --prod` → note the `https://…vercel.app` URL and connect the Git integration so `main` auto-deploys
-- [ ] **Step 7:** `curl -sI <url>` → `HTTP/2 200`
+- [ ] **Step 5:** `git init`, commit `chore: scaffold next.js app with test tooling`, then push to `origin` = github.com/mehedihasansabbir220/Huurbaken
+- [ ] ~~Step 6: deploy~~ → moved to Task 10 (Netlify, done by the client at the end)
 
-**Done when:** a placeholder page is live on HTTPS and the repo is public.
+**Done when:** build, lint and tests pass and the code is on the public repo.
 
 ---
 
@@ -256,9 +255,9 @@ export async function submitContact(prev: ActionState, formData: FormData): Prom
 
 ### Task 10: Production QA and hardening
 
-- [ ] **Step 1:** Set `NEXT_PUBLIC_SITE_URL`, `RESEND_API_KEY`, `LEAD_NOTIFY_EMAIL` on Vercel; redeploy
+- [ ] **Step 1:** Add `netlify.toml` (`[build] command = "npm run build"`, `publish = ".next"`, Node 22), connect the GitHub repo in Netlify, and set `NEXT_PUBLIC_SITE_URL`, `RESEND_API_KEY`, `LEAD_NOTIFY_EMAIL`; deploy → `https://….netlify.app`
 - [ ] **Step 2:** Run the Playwright suite against production: `BASE_URL=<live url> npm run test:e2e` → PASS
-- [ ] **Step 3:** Submit one real test lead on production → the email arrives (or the `[lead]` line shows in the Vercel logs)
+- [ ] **Step 3:** Submit one real test lead on production → the email arrives (or the `[lead]` line shows in the Netlify function logs)
 - [ ] **Step 4:** Lighthouse mobile on `/nl` and `/nl/aanbod-aanvragen` → Perf ≥ 90, A11y / BP / SEO ≥ 95. Fix and re-run until they pass
 - [ ] **Step 5:** Manual check in Chrome device mode at 390 / 768 / 1024 / 1440 + Safari + Firefox: menu, switcher, form
 - [ ] **Step 6:** Commit any fixes `fix: qa findings`

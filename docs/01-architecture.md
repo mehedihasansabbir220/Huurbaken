@@ -27,7 +27,7 @@ Tone: calm, honest, no-nonsense. Plain language and no aggressive sales talk.
 
 | Layer | Choice | Why |
 |-------|--------|-----|
-| Framework | **Next.js 15 (App Router) + React 19 + TypeScript** | Static generation for speed and SEO, Server Actions for the form, first-class on Vercel |
+| Framework | **Next.js 16 (App Router) + React 19 + TypeScript** | Static generation for speed and SEO, Server Actions for the form; runs on Netlify through its Next.js runtime (OpenNext) |
 | Styling | **Tailwind CSS v4** | Fast to build, design tokens in one CSS file, small output |
 | i18n | **next-intl** | Locale routing (`/nl`, `/en`), translated pathnames, typed messages, works in Server Components |
 | Forms | **React Hook Form + Zod** (one schema shared by client and server) | One source of truth for validation |
@@ -38,7 +38,7 @@ Tone: calm, honest, no-nonsense. Plain language and no aggressive sales talk.
 | Icons | `lucide-react` (shadcn default) | Open source, tree-shakeable |
 | Images | Free Unsplash photos, downloaded into `/public/images`, served through `next/image` | No hotlinking, automatic AVIF/WebP and responsive sizes |
 | Linting | ESLint (next config) + Prettier | Consistent code |
-| Hosting | **Vercel** (free tier, automatic HTTPS, preview deploys); deployed in **Task 1** and auto-deployed on every push | Zero-config for Next.js; deploy problems show up early |
+| Hosting | **Netlify** (free tier, automatic HTTPS, deploy previews; Next.js auto-detected with `@netlify/plugin-nextjs`). Deployed at the end (Task 10), from the GitHub repo | Chosen by the client; supports SSG, Server Actions and the proxy |
 | Testing | **Vitest** (unit) + **Playwright** (e2e) | See §12 |
 | Repo | **GitHub** (public) | Required deliverable |
 
@@ -47,7 +47,7 @@ Tone: calm, honest, no-nonsense. Plain language and no aggressive sales talk.
 ## 4. Rendering model
 
 ```
-Browser ──► Vercel Edge (middleware: locale detection / redirect)
+Browser ──► Netlify (proxy.ts: locale detection / redirect)
              │
              ├─► Static pages (SSG at build, per locale)  ── HTML + CSS, almost no JS
              │
@@ -56,7 +56,7 @@ Browser ──► Vercel Edge (middleware: locale detection / redirect)
                     ├─ checkGuard: honeypot + min 3s + 5 per IP per 10 min
                     └─ getNotifier() → LeadNotifier.notify(event)
                           ├─ ResendNotifier  (if RESEND_API_KEY)
-                          ├─ ConsoleNotifier (fallback, visible in Vercel logs)
+                          ├─ ConsoleNotifier (fallback, visible in Netlify function logs)
                           └─ FailingNotifier (FORCE_NOTIFIER_ERROR=1, e2e only)
 ```
 
@@ -165,4 +165,4 @@ Test widths: **360, 390, 768, 1024, 1440**.
 - `npm test` and `npm run test:e2e` pass locally and against production.
 - No horizontal scroll at 360px. Layouts are checked on tablet and desktop.
 - Lighthouse targets are met on the home page (mobile).
-- Live on HTTPS (Vercel) + public GitHub repo + README with brand assets, colors and fonts.
+- Live on HTTPS (Netlify) + public GitHub repo + README with brand assets, colors and fonts.
