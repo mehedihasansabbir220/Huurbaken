@@ -47,39 +47,247 @@
     },
     "howItWorks": {
       "title": "Zo werkt het",
-      "description": "In vier heldere stappen van eerste contact tot de notaris. Zonder bezichtigingen, zonder kosten."
+      "description": "In vier heldere stappen van eerste contact tot de notaris. Zonder bezichtigingen, zonder kosten.",
+      "eyebrow": "Werkwijze",
+      "timeline": {
+        "title": "Van eerste contact tot de notaris",
+        "lead": "Gemiddeld duurt het hele traject vier tot zes weken. Jij bepaalt het tempo.",
+        "items": {
+          "contact": {
+            "title": "Je laat je gegevens achter",
+            "when": "Dag 1",
+            "text": "Vul het formulier in, bel ons of stuur een e-mail. We vragen alleen wat we nodig hebben: het adres, het type pand en de huursituatie. Binnen 48 uur bellen of mailen we je terug."
+          },
+          "review": {
+            "title": "Wij beoordelen het pand",
+            "when": "Week 1",
+            "text": "We bekijken de locatie, de huurinkomsten en de staat van het pand. Meestal volstaat één kort bezoek, op een moment dat jou en je huurder uitkomt. Een volledige bezichtiging of taxatie is niet nodig."
+          },
+          "offer": {
+            "title": "Je ontvangt een schriftelijk bod",
+            "when": "Binnen een week",
+            "text": "Je krijgt een vrijblijvend bod op papier, met uitleg hoe we tot de prijs komen. Neem rustig de tijd, overleg met familie of je adviseur en stel gerust vragen."
+          },
+          "notary": {
+            "title": "Overdracht bij de notaris",
+            "when": "Op een datum die jij kiest",
+            "text": "Ga je akkoord, dan regelen wij de koopovereenkomst en de notaris. De notariskosten zijn voor ons. Het geld staat direct na de overdracht op je rekening."
+          }
+        }
+      },
+      "noNeed": {
+        "title": "Wat je allemaal niet hoeft te doen",
+        "lead": "Verkopen aan Huurbaken scheelt je een hoop werk en onzekerheid.",
+        "items": {
+          "viewings": "Geen bezichtigingen met vreemden in de woning van je huurder",
+          "repairs": "Niets opknappen of verbouwen vooraf",
+          "agent": "Geen makelaar zoeken of courtage betalen",
+          "tenant": "Je huurder hoeft niet te verhuizen of op te zeggen",
+          "financing": "Geen onzekerheid over financiering van de koper",
+          "paperwork": "Geen papierwerk: wij regelen koopakte en notaris"
+        }
+      }
     },
     "whatWeBuy": {
       "title": "Wat wij kopen",
-      "description": "Appartementen, eengezinswoningen, complexen en gemengd vastgoed – verhuurd, deels verhuurd of leeg."
+      "description": "Appartementen, eengezinswoningen, complexen en gemengd vastgoed – verhuurd, deels verhuurd of leeg.",
+      "eyebrow": "Wat wij kopen",
+      "types": {
+        "title": "Soorten vastgoed",
+        "lead": "Klik op een type om direct een bod aan te vragen."
+      },
+      "situations": {
+        "title": "Voor elke situatie",
+        "lead": "Eigenaren verkopen om veel verschillende redenen. Welke het ook is, we denken mee.",
+        "items": {
+          "inherited": {
+            "title": "Geërfd vastgoed",
+            "text": "Je hebt een verhuurde woning geërfd en wilt het netjes afwikkelen, eventueel met meerdere erfgenamen."
+          },
+          "management": {
+            "title": "Klaar met verhuren",
+            "text": "Onderhoud, huurders en regels kosten je te veel tijd of energie."
+          },
+          "retirement": {
+            "title": "Pensioen of vermogen vrijmaken",
+            "text": "Je wilt je vastgoed omzetten in vrij beschikbaar vermogen."
+          },
+          "tenant": {
+            "title": "Lastige huursituatie",
+            "text": "Een lage huur, een lopend geschil of een huurder met beschermde rechten."
+          },
+          "portfolio": {
+            "title": "Portefeuille afbouwen",
+            "text": "Je verkoopt een deel van je portefeuille of een heel complex in één keer."
+          },
+          "repairs": {
+            "title": "Achterstallig onderhoud",
+            "text": "Het pand heeft een opknapbeurt nodig die je zelf niet meer wilt doen."
+          }
+        }
+      },
+      "conditions": {
+        "title": "Waar we op letten",
+        "items": {
+          "rental": "Verhuurd, deels verhuurd of leeg",
+          "condition": "Elke staat: van instapklaar tot opknapper",
+          "regions": "Heel Nederland en de grotere Duitse steden",
+          "size": "Van 1 woning tot complexen met 100+ eenheden"
+        }
+      }
     },
     "about": {
       "title": "Over Huurbaken",
-      "description": "Wie wij zijn, waar wij voor staan en waarom eigenaren ons vertrouwen."
+      "description": "Wie wij zijn, waar wij voor staan en waarom eigenaren ons vertrouwen.",
+      "eyebrow": "Over ons",
+      "story": {
+        "title": "Een baken voor eigenaren van verhuurd vastgoed",
+        "p1": "Huurbaken is opgericht door mensen die zelf jarenlang woningen verhuurden. We zagen hoe moeilijk het is om een verhuurde woning te verkopen: makelaars willen een lege woning, kopers willen er zelf in en huurders raken onzeker.",
+        "p2": "Daarom kopen wij verhuurde woningen en complexen direct van de eigenaar, met de huurder erin. Eerlijk geprijsd, helder uitgelegd en zonder gedoe. Een baken in een markt die vaak ondoorzichtig is.",
+        "imageAlt": "Traditionele Nederlandse huizen aan een klinkerstraat"
+      },
+      "values": {
+        "title": "Waar we voor staan",
+        "items": {
+          "fair": {
+            "title": "Eerlijk",
+            "text": "Een onderbouwd bod dat je kunt narekenen. Geen lokkertjes die later naar beneden gaan."
+          },
+          "clear": {
+            "title": "Helder",
+            "text": "Je weet altijd waar je staat: wat de volgende stap is, wanneer, en wat het kost (niets)."
+          },
+          "human": {
+            "title": "Menselijk",
+            "text": "Achter elke woning zit een eigenaar en een huurder. We gaan met beiden zorgvuldig om."
+          }
+        }
+      }
     },
     "faq": {
       "title": "Veelgestelde vragen",
-      "description": "Antwoorden op de meest gestelde vragen over het verkopen van een verhuurde woning."
+      "description": "Antwoorden op de meest gestelde vragen over het verkopen van een verhuurde woning.",
+      "eyebrow": "Veelgestelde vragen",
+      "more": {
+        "title": "Staat je vraag er niet tussen?",
+        "text": "Bel of mail ons gerust. We denken graag met je mee, ook als je nog twijfelt.",
+        "button": "Neem contact op"
+      }
     },
     "getAnOffer": {
       "title": "Vraag een vrijblijvend bod aan",
-      "description": "Vul in drie korte stappen je gegevens in. Binnen 48 uur nemen wij contact met je op."
+      "description": "Vul in drie korte stappen je gegevens in. Binnen 48 uur nemen wij contact met je op.",
+      "eyebrow": "Gratis en vrijblijvend",
+      "aside": {
+        "title": "Wat je van ons mag verwachten",
+        "ticks": {
+          "reply": "Binnen 48 uur een reactie",
+          "tenant": "De huurder blijft gewoon wonen",
+          "fees": "Geen kosten, ook niet voor de notaris",
+          "noObligation": "Vrijblijvend: jij beslist"
+        },
+        "callTitle": "Liever persoonlijk?",
+        "callText": "Bel ons, dan vullen we het samen in.",
+        "hours": "Ma–vr 9:00–18:00"
+      }
     },
     "thankYou": {
       "title": "Bedankt voor je aanvraag",
-      "description": "We hebben je gegevens ontvangen en nemen binnen 48 uur contact met je op."
+      "description": "We hebben je gegevens ontvangen en nemen binnen 48 uur contact met je op.",
+      "eyebrow": "Aanvraag ontvangen",
+      "next": {
+        "title": "Wat er nu gebeurt",
+        "items": {
+          "call": {
+            "title": "We nemen contact op",
+            "text": "Binnen 48 uur bellen of mailen we je, zoals je hebt aangegeven."
+          },
+          "offer": {
+            "title": "Je ontvangt een bod",
+            "text": "Na een korte beoordeling krijg je binnen een week een schriftelijk bod."
+          },
+          "decide": {
+            "title": "Jij beslist",
+            "text": "Neem de tijd. Pas als jij akkoord gaat, plannen we de notaris."
+          }
+        }
+      },
+      "home": "Terug naar de homepage",
+      "call": "Vragen in de tussentijd? Bel"
     },
     "contact": {
       "title": "Contact",
-      "description": "Bel, mail of stuur ons een bericht. We helpen je graag verder."
+      "description": "Bel, mail of stuur ons een bericht. We helpen je graag verder.",
+      "eyebrow": "Contact",
+      "details": {
+        "title": "Direct contact",
+        "phone": "Telefoon",
+        "email": "E-mail",
+        "address": "Adres",
+        "hours": "Bereikbaar",
+        "hoursValue": "Maandag t/m vrijdag, 9:00–18:00"
+      },
+      "formTitle": "Stuur ons een bericht",
+      "formLead": "We reageren binnen één werkdag."
     },
     "privacy": {
       "title": "Privacyverklaring",
-      "description": "Hoe Huurbaken met je persoonsgegevens omgaat."
+      "description": "Hoe Huurbaken met je persoonsgegevens omgaat.",
+      "testData": "Testdata: Huurbaken is een fictief bedrijf. Deze tekst is een voorbeeld en geen juridisch advies.",
+      "updated": "Laatst bijgewerkt: 1 december 2026",
+      "sections": {
+        "controller": {
+          "title": "1. Wie is verantwoordelijk?",
+          "text": "Huurbaken GmbH, {address}, is verantwoordelijk voor de verwerking van je persoonsgegevens. Je bereikt ons via {email}."
+        },
+        "data": {
+          "title": "2. Welke gegevens verwerken we?",
+          "text": "Gegevens die je zelf invult: naam, e-mailadres, telefoonnummer, gegevens over het pand en je bericht. Daarnaast technische gegevens zoals je IP-adres, alleen om misbruik van formulieren te voorkomen."
+        },
+        "purpose": {
+          "title": "3. Waarvoor gebruiken we ze?",
+          "text": "Om contact met je op te nemen over je aanvraag en je een bod te doen. We gebruiken je gegevens niet voor nieuwsbrieven of reclame zonder je toestemming."
+        },
+        "legal": {
+          "title": "4. Op welke grondslag?",
+          "text": "Je toestemming (art. 6 lid 1 sub a AVG) en het nemen van precontractuele maatregelen op jouw verzoek (art. 6 lid 1 sub b AVG)."
+        },
+        "retention": {
+          "title": "5. Hoe lang bewaren we ze?",
+          "text": "Komt er geen koop tot stand, dan verwijderen we je gegevens uiterlijk 12 maanden na het laatste contact. Bij een koop gelden de wettelijke bewaartermijnen."
+        },
+        "sharing": {
+          "title": "6. Met wie delen we ze?",
+          "text": "Alleen met dienstverleners die we nodig hebben, zoals onze e-mailprovider, op basis van een verwerkersovereenkomst. We verkopen je gegevens nooit."
+        },
+        "rights": {
+          "title": "7. Jouw rechten",
+          "text": "Je hebt recht op inzage, correctie, verwijdering, beperking, overdraagbaarheid en bezwaar. Je kunt je toestemming altijd intrekken en een klacht indienen bij een toezichthouder."
+        },
+        "cookies": {
+          "title": "8. Cookies",
+          "text": "We gebruiken alleen een functionele cookie om je taalkeuze te onthouden. Er zijn geen tracking- of advertentiecookies."
+        }
+      }
     },
     "imprint": {
       "title": "Impressum",
-      "description": "Wettelijk verplichte bedrijfsgegevens van Huurbaken."
+      "description": "Wettelijk verplichte bedrijfsgegevens van Huurbaken.",
+      "testData": "Testdata: Huurbaken is een fictief bedrijf. Alle gegevens hieronder zijn verzonnen.",
+      "labels": {
+        "company": "Bedrijf",
+        "address": "Adres",
+        "represented": "Vertegenwoordigd door",
+        "representedValue": "Max Mustermann (directeur)",
+        "contact": "Contact",
+        "registry": "Handelsregister",
+        "vat": "Btw-identificatienummer",
+        "responsible": "Verantwoordelijk voor de inhoud (§ 18 lid 2 MStV)"
+      },
+      "disclaimer": {
+        "title": "Aansprakelijkheid",
+        "text": "De inhoud van deze website is met zorg samengesteld. Wij zijn echter niet aansprakelijk voor de juistheid, volledigheid en actualiteit ervan, noch voor de inhoud van externe links."
+      }
     }
   },
   "form": {
@@ -399,5 +607,12 @@
         "a": "We gebruiken je gegevens alleen om contact met je op te nemen over je aanvraag. We delen ze nooit met derden. Lees meer in onze privacyverklaring."
       }
     }
+  },
+  "notFound": {
+    "eyebrow": "Foutcode 404",
+    "title": "Deze pagina bestaat niet (meer)",
+    "text": "Misschien is de link verouderd of is er een typfout gemaakt. Geen zorgen: je kunt altijd direct een bod aanvragen of terug naar de homepage.",
+    "cta": "Gratis bod aanvragen",
+    "home": "Naar de homepage"
   }
 }

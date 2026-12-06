@@ -47,39 +47,247 @@
     },
     "howItWorks": {
       "title": "How it works",
-      "description": "Four clear steps from first contact to the notary. No viewings, no fees."
+      "description": "Four clear steps from first contact to the notary. No viewings, no fees.",
+      "eyebrow": "How it works",
+      "timeline": {
+        "title": "From first contact to the notary",
+        "lead": "On average the whole process takes four to six weeks. You set the pace.",
+        "items": {
+          "contact": {
+            "title": "You leave your details",
+            "when": "Day 1",
+            "text": "Fill in the form, call us or send an email. We only ask what we need: the address, the type of property and the rental situation. We call or email you back within 48 hours."
+          },
+          "review": {
+            "title": "We assess the property",
+            "when": "Week 1",
+            "text": "We look at the location, the rental income and the condition of the property. Usually one short visit is enough, at a time that suits you and your tenant. No full viewing or valuation needed."
+          },
+          "offer": {
+            "title": "You receive a written offer",
+            "when": "Within a week",
+            "text": "You get a no-obligation offer in writing, explaining how we arrived at the price. Take your time, talk it over with family or your adviser and ask us anything."
+          },
+          "notary": {
+            "title": "Transfer at the notary",
+            "when": "On a date you choose",
+            "text": "If you accept, we arrange the purchase agreement and the notary. We pay the notary costs. The money is in your account right after the transfer."
+          }
+        }
+      },
+      "noNeed": {
+        "title": "Everything you don't have to do",
+        "lead": "Selling to Huurbaken saves you a lot of work and uncertainty.",
+        "items": {
+          "viewings": "No viewings with strangers in your tenant's home",
+          "repairs": "No repairs or renovations beforehand",
+          "agent": "No agent to find and no commission to pay",
+          "tenant": "Your tenant doesn't have to move out or give notice",
+          "financing": "No uncertainty about the buyer's financing",
+          "paperwork": "No paperwork: we handle the deed and the notary"
+        }
+      }
     },
     "whatWeBuy": {
       "title": "What we buy",
-      "description": "Apartments, houses, multi-unit buildings and mixed-use property – rented, partly rented or vacant."
+      "description": "Apartments, houses, multi-unit buildings and mixed-use property – rented, partly rented or vacant.",
+      "eyebrow": "What we buy",
+      "types": {
+        "title": "Types of property",
+        "lead": "Click a type to request an offer right away."
+      },
+      "situations": {
+        "title": "For every situation",
+        "lead": "Owners sell for many different reasons. Whatever yours is, we will work with you.",
+        "items": {
+          "inherited": {
+            "title": "Inherited property",
+            "text": "You inherited a rented home and want to settle it properly, possibly with several heirs."
+          },
+          "management": {
+            "title": "Done with being a landlord",
+            "text": "Maintenance, tenants and regulations take too much of your time or energy."
+          },
+          "retirement": {
+            "title": "Retirement or freeing up capital",
+            "text": "You want to turn your property into money you can actually use."
+          },
+          "tenant": {
+            "title": "Difficult rental situation",
+            "text": "Low rent, an ongoing dispute or a tenant with protected rights."
+          },
+          "portfolio": {
+            "title": "Reducing a portfolio",
+            "text": "You are selling part of your portfolio or a whole building in one go."
+          },
+          "repairs": {
+            "title": "Overdue maintenance",
+            "text": "The property needs work that you no longer want to do yourself."
+          }
+        }
+      },
+      "conditions": {
+        "title": "What we look for",
+        "items": {
+          "rental": "Rented, partly rented or vacant",
+          "condition": "Any condition: from move-in ready to fixer-upper",
+          "regions": "All of the Netherlands and the larger German cities",
+          "size": "From 1 home to buildings with 100+ units"
+        }
+      }
     },
     "about": {
       "title": "About Huurbaken",
-      "description": "Who we are, what we stand for and why owners trust us."
+      "description": "Who we are, what we stand for and why owners trust us.",
+      "eyebrow": "About us",
+      "story": {
+        "title": "A beacon for owners of rented property",
+        "p1": "Huurbaken was founded by people who rented out homes themselves for years. We saw how hard it is to sell a rented home: agents want it empty, buyers want to live in it, and tenants get worried.",
+        "p2": "That is why we buy rented homes and buildings directly from their owners, with the tenants in place. Fairly priced, clearly explained and without the hassle. A beacon in a market that is often hard to see through.",
+        "imageAlt": "Traditional Dutch houses along a cobbled street"
+      },
+      "values": {
+        "title": "What we stand for",
+        "items": {
+          "fair": {
+            "title": "Fair",
+            "text": "A reasoned offer you can check for yourself. No teaser prices that drop later."
+          },
+          "clear": {
+            "title": "Clear",
+            "text": "You always know where you stand: what the next step is, when, and what it costs (nothing)."
+          },
+          "human": {
+            "title": "Human",
+            "text": "Behind every home there is an owner and a tenant. We treat both with care."
+          }
+        }
+      }
     },
     "faq": {
       "title": "Frequently asked questions",
-      "description": "Answers to the most common questions about selling a rented home."
+      "description": "Answers to the most common questions about selling a rented home.",
+      "eyebrow": "FAQ",
+      "more": {
+        "title": "Can't find your question?",
+        "text": "Feel free to call or email us. We are happy to help, even if you are still unsure.",
+        "button": "Contact us"
+      }
     },
     "getAnOffer": {
       "title": "Request a free, no-obligation offer",
-      "description": "Share your details in three short steps. We will contact you within 48 hours."
+      "description": "Share your details in three short steps. We will contact you within 48 hours.",
+      "eyebrow": "Free and no obligation",
+      "aside": {
+        "title": "What you can expect from us",
+        "ticks": {
+          "reply": "A reply within 48 hours",
+          "tenant": "Your tenant simply stays",
+          "fees": "No fees, not even for the notary",
+          "noObligation": "No obligation: you decide"
+        },
+        "callTitle": "Prefer to talk?",
+        "callText": "Call us and we will fill it in together.",
+        "hours": "Mon–Fri 9:00–18:00"
+      }
     },
     "thankYou": {
       "title": "Thank you for your request",
-      "description": "We have received your details and will contact you within 48 hours."
+      "description": "We have received your details and will contact you within 48 hours.",
+      "eyebrow": "Request received",
+      "next": {
+        "title": "What happens next",
+        "items": {
+          "call": {
+            "title": "We get in touch",
+            "text": "Within 48 hours we call or email you, as you indicated."
+          },
+          "offer": {
+            "title": "You receive an offer",
+            "text": "After a short assessment you get a written offer within a week."
+          },
+          "decide": {
+            "title": "You decide",
+            "text": "Take your time. Only when you agree do we schedule the notary."
+          }
+        }
+      },
+      "home": "Back to the homepage",
+      "call": "Questions in the meantime? Call"
     },
     "contact": {
       "title": "Contact",
-      "description": "Call, email or send us a message. We are happy to help."
+      "description": "Call, email or send us a message. We are happy to help.",
+      "eyebrow": "Contact",
+      "details": {
+        "title": "Get in touch directly",
+        "phone": "Phone",
+        "email": "Email",
+        "address": "Address",
+        "hours": "Available",
+        "hoursValue": "Monday to Friday, 9:00–18:00"
+      },
+      "formTitle": "Send us a message",
+      "formLead": "We reply within one working day."
     },
     "privacy": {
       "title": "Privacy policy",
-      "description": "How Huurbaken handles your personal data."
+      "description": "How Huurbaken handles your personal data.",
+      "testData": "Test data: Huurbaken is a fictional company. This text is an example and not legal advice.",
+      "updated": "Last updated: 1 December 2026",
+      "sections": {
+        "controller": {
+          "title": "1. Who is responsible?",
+          "text": "Huurbaken GmbH, {address}, is responsible for processing your personal data. You can reach us at {email}."
+        },
+        "data": {
+          "title": "2. What data do we process?",
+          "text": "Data you enter yourself: name, email address, phone number, details about the property and your message. Also technical data such as your IP address, only to prevent abuse of our forms."
+        },
+        "purpose": {
+          "title": "3. What do we use it for?",
+          "text": "To contact you about your request and to make you an offer. We do not use your data for newsletters or advertising without your consent."
+        },
+        "legal": {
+          "title": "4. On what legal basis?",
+          "text": "Your consent (Art. 6(1)(a) GDPR) and taking pre-contractual steps at your request (Art. 6(1)(b) GDPR)."
+        },
+        "retention": {
+          "title": "5. How long do we keep it?",
+          "text": "If no sale takes place, we delete your data no later than 12 months after our last contact. If a sale does take place, the statutory retention periods apply."
+        },
+        "sharing": {
+          "title": "6. Who do we share it with?",
+          "text": "Only with service providers we need, such as our email provider, under a data processing agreement. We never sell your data."
+        },
+        "rights": {
+          "title": "7. Your rights",
+          "text": "You have the right to access, rectification, erasure, restriction, portability and objection. You can withdraw your consent at any time and lodge a complaint with a supervisory authority."
+        },
+        "cookies": {
+          "title": "8. Cookies",
+          "text": "We only use a functional cookie to remember your language choice. There are no tracking or advertising cookies."
+        }
+      }
     },
     "imprint": {
       "title": "Imprint",
-      "description": "Legally required company information for Huurbaken."
+      "description": "Legally required company information for Huurbaken.",
+      "testData": "Test data: Huurbaken is a fictional company. All details below are made up.",
+      "labels": {
+        "company": "Company",
+        "address": "Address",
+        "represented": "Represented by",
+        "representedValue": "Max Mustermann (Managing Director)",
+        "contact": "Contact",
+        "registry": "Commercial register",
+        "vat": "VAT ID",
+        "responsible": "Responsible for content (§ 18(2) MStV)"
+      },
+      "disclaimer": {
+        "title": "Liability",
+        "text": "The content of this website has been compiled with care. However, we accept no liability for its accuracy, completeness or timeliness, nor for the content of external links."
+      }
     }
   },
   "form": {
@@ -399,5 +607,12 @@
         "a": "We only use your details to contact you about your request. We never share them with third parties. Read more in our privacy policy."
       }
     }
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "This page doesn't exist (anymore)",
+    "text": "The link may be outdated or contain a typo. No worries: you can always request an offer right away or go back to the homepage.",
+    "cta": "Get a free offer",
+    "home": "Go to the homepage"
   }
 }

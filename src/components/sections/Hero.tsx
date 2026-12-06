@@ -1,27 +1,12 @@
 import Image from 'next/image';
-import { Check } from 'lucide-react';
 import { getTranslations } from 'next-intl/server';
 import heroImage from '@/../public/images/hero-street.jpg';
+import { CheckList } from '@/components/common/CheckList';
 import { BeaconRays } from '@/components/common/BeaconRays';
 import { Container } from '@/components/common/Container';
 import { QuickLeadForm } from '@/components/forms/QuickLeadForm';
 
 const TICKS = ['tenant', 'fees', 'reply'] as const;
-
-function Ticks({ items, className }: { items: string[]; className?: string }) {
-  return (
-    <ul className={className}>
-      {items.map((label) => (
-        <li key={label} className="flex items-center gap-3 font-medium text-navy-900">
-          <span className="grid size-7 shrink-0 place-items-center rounded-full bg-teal-600/10">
-            <Check aria-hidden className="size-4 text-teal-600" strokeWidth={2.5} />
-          </span>
-          {label}
-        </li>
-      ))}
-    </ul>
-  );
-}
 
 /**
  * Home hero (design system §7): sand background running under the transparent header,
@@ -46,7 +31,7 @@ export async function Hero() {
             })}
           </h1>
           <p className="mt-5 max-w-[50ch] text-lead text-stone-500">{t('lead')}</p>
-          <Ticks items={ticks} className="mt-8 hidden flex-col gap-3 lg:flex" />
+          <CheckList items={ticks} className="mt-8 hidden lg:flex" />
         </div>
 
         <div className="relative lg:col-span-5">
@@ -65,7 +50,7 @@ export async function Hero() {
             <div aria-hidden className="absolute inset-0 hidden bg-gradient-to-t from-navy-900/60 via-navy-900/10 to-transparent lg:block" />
             <QuickLeadForm className="relative" />
           </div>
-          <Ticks items={ticks} className="mt-8 flex flex-col gap-3 lg:hidden" />
+          <CheckList items={ticks} className="mt-8 lg:hidden" />
         </div>
       </Container>
     </section>
