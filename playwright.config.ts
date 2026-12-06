@@ -32,7 +32,8 @@ export default defineConfig({
           command: `npm run build && npx next start -p ${PORT}`,
           url: `http://localhost:${PORT}/nl`,
           // Every test submits from 127.0.0.1, so raise the per-IP limit for the test server only.
-          env: { LEAD_RATE_LIMIT: '1000' },
+          // Test servers must never send real email, even when .env holds a live Resend key.
+          env: { LEAD_RATE_LIMIT: '1000', LEAD_NOTIFIER: 'console' },
           reuseExistingServer: !process.env.CI,
           timeout: 240_000,
         },
@@ -40,7 +41,7 @@ export default defineConfig({
           // Waits for the first server (so the build is finished), then serves it with a failing notifier.
           command: `until curl -sf -o /dev/null http://localhost:${PORT}/nl; do sleep 1; done; npx next start -p ${ERROR_PORT}`,
           url: `http://localhost:${ERROR_PORT}/nl`,
-          env: { FORCE_NOTIFIER_ERROR: '1', LEAD_RATE_LIMIT: '1000' },
+          env: { FORCE_NOTIFIER_ERROR: '1', LEAD_RATE_LIMIT: '1000', LEAD_NOTIFIER: 'console' },
           reuseExistingServer: !process.env.CI,
           timeout: 300_000,
         },

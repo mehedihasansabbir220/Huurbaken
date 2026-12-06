@@ -62,6 +62,8 @@ export class FailingNotifier implements LeadNotifier {
 
 export function getNotifier(env: NodeJS.ProcessEnv = process.env): LeadNotifier {
   if (env.FORCE_NOTIFIER_ERROR === '1') return new FailingNotifier();
+  // Explicit opt-out for test servers: Next's .env loading would otherwise bring back the real key.
+  if (env.LEAD_NOTIFIER === 'console') return new ConsoleNotifier();
   if (env.RESEND_API_KEY) {
     return new ResendNotifier(
       env.RESEND_API_KEY,

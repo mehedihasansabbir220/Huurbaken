@@ -37,6 +37,10 @@ describe('getNotifier', () => {
     );
   });
 
+  test('LEAD_NOTIFIER=console never emails, even with a Resend key in .env (e2e servers)', () => {
+    expect(getNotifier(env({ LEAD_NOTIFIER: 'console', RESEND_API_KEY: 're_live' }))).toBeInstanceOf(ConsoleNotifier);
+  });
+
   test('FORCE_NOTIFIER_ERROR=1 wins over everything (e2e error path)', () => {
     expect(getNotifier(env({ FORCE_NOTIFIER_ERROR: '1', RESEND_API_KEY: 're_test' }))).toBeInstanceOf(
       FailingNotifier,
