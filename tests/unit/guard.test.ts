@@ -49,4 +49,14 @@ describe('checkGuard', () => {
     for (let i = 0; i < 10; i++) checkGuard({ honeypot: 'x', startedAt: T0 - 10_000, ip: '6.6.6.6', now: T0 + i });
     expect(ok('6.6.6.6', T0 + 20).ok).toBe(true);
   });
+
+  test('a custom limit can be passed (e2e servers raise it; production keeps 5)', () => {
+    for (let i = 0; i < 8; i++) {
+      expect(checkGuard({ honeypot: '', startedAt: T0 - 10_000, ip: '7.7.7.7', now: T0 + i, limit: 8 }).ok).toBe(true);
+    }
+    expect(checkGuard({ honeypot: '', startedAt: T0 - 10_000, ip: '7.7.7.7', now: T0 + 9, limit: 8 })).toEqual({
+      ok: false,
+      reason: 'rate_limited',
+    });
+  });
 });

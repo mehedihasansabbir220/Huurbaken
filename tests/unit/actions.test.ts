@@ -79,6 +79,13 @@ describe('submitLead', () => {
     expect(notify).not.toHaveBeenCalled();
   });
 
+  test('LEAD_RATE_LIMIT env raises the limit (used by the e2e servers)', async () => {
+    vi.stubEnv('LEAD_RATE_LIMIT', '7');
+    for (let i = 0; i < 7; i++) expect(await submitLead(idle, leadForm())).toEqual({ status: 'success' });
+    expect(await submitLead(idle, leadForm())).toEqual({ status: 'error', formError: 'rate_limited' });
+    vi.unstubAllEnvs();
+  });
+
   test('6th submit from the same IP → formError rate_limited', async () => {
     for (let i = 0; i < 5; i++) await submitLead(idle, leadForm());
     expect(await submitLead(idle, leadForm())).toEqual({ status: 'error', formError: 'rate_limited' });

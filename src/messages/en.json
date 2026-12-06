@@ -41,15 +41,175 @@
     "testData": "Fictional company – all information on this website is test data."
   },
   "pages": {
-    "home": { "title": "Sell your rented property", "description": "Huurbaken buys rented homes and buildings directly from their owners. The tenant stays, and you pay no fees." },
-    "howItWorks": { "title": "How it works", "description": "Four clear steps from first contact to the notary. No viewings, no fees." },
-    "whatWeBuy": { "title": "What we buy", "description": "Apartments, houses, multi-unit buildings and mixed-use property – rented, partly rented or vacant." },
-    "about": { "title": "About Huurbaken", "description": "Who we are, what we stand for and why owners trust us." },
-    "faq": { "title": "Frequently asked questions", "description": "Answers to the most common questions about selling a rented home." },
-    "getAnOffer": { "title": "Request a free, no-obligation offer", "description": "Share your details in three short steps. We will contact you within 48 hours." },
-    "thankYou": { "title": "Thank you for your request", "description": "We have received your details and will contact you within 48 hours." },
-    "contact": { "title": "Contact", "description": "Call, email or send us a message. We are happy to help." },
-    "privacy": { "title": "Privacy policy", "description": "How Huurbaken handles your personal data." },
-    "imprint": { "title": "Imprint", "description": "Legally required company information for Huurbaken." }
+    "home": {
+      "title": "Sell your rented property",
+      "description": "Huurbaken buys rented homes and buildings directly from their owners. The tenant stays, and you pay no fees."
+    },
+    "howItWorks": {
+      "title": "How it works",
+      "description": "Four clear steps from first contact to the notary. No viewings, no fees."
+    },
+    "whatWeBuy": {
+      "title": "What we buy",
+      "description": "Apartments, houses, multi-unit buildings and mixed-use property – rented, partly rented or vacant."
+    },
+    "about": {
+      "title": "About Huurbaken",
+      "description": "Who we are, what we stand for and why owners trust us."
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "description": "Answers to the most common questions about selling a rented home."
+    },
+    "getAnOffer": {
+      "title": "Request a free, no-obligation offer",
+      "description": "Share your details in three short steps. We will contact you within 48 hours."
+    },
+    "thankYou": {
+      "title": "Thank you for your request",
+      "description": "We have received your details and will contact you within 48 hours."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Call, email or send us a message. We are happy to help."
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "description": "How Huurbaken handles your personal data."
+    },
+    "imprint": {
+      "title": "Imprint",
+      "description": "Legally required company information for Huurbaken."
+    }
+  },
+  "form": {
+    "stepOf": "Step {current} of {total}",
+    "steps": {
+      "property": "Your property",
+      "situation": "Your situation",
+      "contact": "Your details"
+    },
+    "stepIntro": {
+      "property": "Tell us briefly which property this is about.",
+      "situation": "Optional – it helps us help you.",
+      "contact": "How can we reach you?"
+    },
+    "fields": {
+      "propertyType": {
+        "label": "What kind of property is it?"
+      },
+      "postcode": {
+        "label": "Postcode",
+        "placeholder": "1234 AB or 10115"
+      },
+      "city": {
+        "label": "City"
+      },
+      "street": {
+        "label": "Street and house number",
+        "hint": "Optional"
+      },
+      "units": {
+        "label": "Number of residential units",
+        "hint": "For a single home, enter 1."
+      },
+      "rentalStatus": {
+        "label": "Is the property currently rented?"
+      },
+      "timeframe": {
+        "label": "When would you like to sell?",
+        "placeholder": "Choose a timeframe"
+      },
+      "message": {
+        "label": "Anything else we should know?",
+        "hint": "For example about the tenants, the condition of the property or your questions.",
+        "placeholder": "Type your message (optional)"
+      },
+      "firstName": {
+        "label": "First name"
+      },
+      "lastName": {
+        "label": "Last name"
+      },
+      "email": {
+        "label": "Email address"
+      },
+      "phone": {
+        "label": "Phone number",
+        "hint": "So we can give you a quick call back."
+      },
+      "preferredContact": {
+        "label": "How would you prefer to be contacted?"
+      },
+      "name": {
+        "label": "Name"
+      },
+      "contactPhone": {
+        "label": "Phone number",
+        "hint": "Optional"
+      },
+      "contactMessage": {
+        "label": "Your message"
+      }
+    },
+    "options": {
+      "propertyType": {
+        "apartment": "Apartment",
+        "house": "House",
+        "multi_unit": "Building / multiple units",
+        "mixed_use": "Mixed use (residential & retail)"
+      },
+      "rentalStatus": {
+        "rented": "Fully rented",
+        "partly": "Partly rented",
+        "vacant": "Vacant"
+      },
+      "timeframe": {
+        "asap": "As soon as possible",
+        "3m": "Within 3 months",
+        "6m_plus": "In 6 months or later",
+        "exploring": "Just exploring"
+      },
+      "preferredContact": {
+        "phone": "By phone",
+        "email": "By email"
+      }
+    },
+    "consent": "I agree to the <link>privacy policy</link> and allow Huurbaken to contact me.",
+    "privacyNote": "Free and without obligation. We never share your details.",
+    "actions": {
+      "next": "Next step",
+      "back": "Back",
+      "submit": "Send request",
+      "sending": "Sending…",
+      "sendMessage": "Send message"
+    },
+    "banner": {
+      "server": "Something went wrong while sending. Your details are still in the form – please try again or call us on {phone}.",
+      "rate_limited": "You have just sent this form several times. Please try again in a few minutes or call us on {phone}."
+    },
+    "errors": {
+      "required": "This field is required.",
+      "tooLong": "This entry is too long.",
+      "postcode": "Enter a valid postcode, for example 1234 AB or 10115.",
+      "phone": "Enter a valid phone number, for example +31 6 12345678.",
+      "email": "Enter a valid email address.",
+      "consent": "Please give consent so we can contact you.",
+      "units": "Enter a number between 1 and 500.",
+      "propertyType": "Choose the type of property.",
+      "rentalStatus": "Choose whether the property is rented.",
+      "messageTooShort": "Write a message of at least 10 characters.",
+      "messageTooLong": "Your message can be at most 1000 characters."
+    },
+    "errorSummary": "Please check the highlighted fields.",
+    "contactSent": "Thank you! We have received your message and will reply within one working day."
+  },
+  "quickForm": {
+    "title": "What is your property worth?",
+    "subtitle": "Get a free, no-obligation offer within 48 hours.",
+    "postcode": "Property postcode",
+    "type": "Property type",
+    "typePlaceholder": "Choose the type",
+    "submit": "Request an offer"
   }
 }

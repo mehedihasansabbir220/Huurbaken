@@ -39,6 +39,8 @@ async function handle<S extends typeof leadSchema | typeof contactSchema>(
     honeypot: String(raw[HONEYPOT] ?? ''),
     startedAt: Number(raw.startedAt),
     ip: await clientIp(),
+    // Only the e2e test servers raise this (all test submits share one IP); production uses the default of 5.
+    limit: Number(process.env.LEAD_RATE_LIMIT) || undefined,
   });
   if (!guard.ok) {
     // Bots get a fake success so they learn nothing; real users only ever hit the rate limit.

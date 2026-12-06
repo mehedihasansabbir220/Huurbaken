@@ -41,15 +41,175 @@
     "testData": "Fictief bedrijf – alle gegevens op deze website zijn testdata."
   },
   "pages": {
-    "home": { "title": "Verhuurde woning verkopen", "description": "Huurbaken koopt verhuurde woningen en complexen direct van de eigenaar. De huurder blijft wonen, jij betaalt geen kosten." },
-    "howItWorks": { "title": "Zo werkt het", "description": "In vier heldere stappen van eerste contact tot de notaris. Zonder bezichtigingen, zonder kosten." },
-    "whatWeBuy": { "title": "Wat wij kopen", "description": "Appartementen, eengezinswoningen, complexen en gemengd vastgoed – verhuurd, deels verhuurd of leeg." },
-    "about": { "title": "Over Huurbaken", "description": "Wie wij zijn, waar wij voor staan en waarom eigenaren ons vertrouwen." },
-    "faq": { "title": "Veelgestelde vragen", "description": "Antwoorden op de meest gestelde vragen over het verkopen van een verhuurde woning." },
-    "getAnOffer": { "title": "Vraag een vrijblijvend bod aan", "description": "Vul in drie korte stappen je gegevens in. Binnen 48 uur nemen wij contact met je op." },
-    "thankYou": { "title": "Bedankt voor je aanvraag", "description": "We hebben je gegevens ontvangen en nemen binnen 48 uur contact met je op." },
-    "contact": { "title": "Contact", "description": "Bel, mail of stuur ons een bericht. We helpen je graag verder." },
-    "privacy": { "title": "Privacyverklaring", "description": "Hoe Huurbaken met je persoonsgegevens omgaat." },
-    "imprint": { "title": "Impressum", "description": "Wettelijk verplichte bedrijfsgegevens van Huurbaken." }
+    "home": {
+      "title": "Verhuurde woning verkopen",
+      "description": "Huurbaken koopt verhuurde woningen en complexen direct van de eigenaar. De huurder blijft wonen, jij betaalt geen kosten."
+    },
+    "howItWorks": {
+      "title": "Zo werkt het",
+      "description": "In vier heldere stappen van eerste contact tot de notaris. Zonder bezichtigingen, zonder kosten."
+    },
+    "whatWeBuy": {
+      "title": "Wat wij kopen",
+      "description": "Appartementen, eengezinswoningen, complexen en gemengd vastgoed – verhuurd, deels verhuurd of leeg."
+    },
+    "about": {
+      "title": "Over Huurbaken",
+      "description": "Wie wij zijn, waar wij voor staan en waarom eigenaren ons vertrouwen."
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "description": "Antwoorden op de meest gestelde vragen over het verkopen van een verhuurde woning."
+    },
+    "getAnOffer": {
+      "title": "Vraag een vrijblijvend bod aan",
+      "description": "Vul in drie korte stappen je gegevens in. Binnen 48 uur nemen wij contact met je op."
+    },
+    "thankYou": {
+      "title": "Bedankt voor je aanvraag",
+      "description": "We hebben je gegevens ontvangen en nemen binnen 48 uur contact met je op."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Bel, mail of stuur ons een bericht. We helpen je graag verder."
+    },
+    "privacy": {
+      "title": "Privacyverklaring",
+      "description": "Hoe Huurbaken met je persoonsgegevens omgaat."
+    },
+    "imprint": {
+      "title": "Impressum",
+      "description": "Wettelijk verplichte bedrijfsgegevens van Huurbaken."
+    }
+  },
+  "form": {
+    "stepOf": "Stap {current} van {total}",
+    "steps": {
+      "property": "Je woning",
+      "situation": "Je situatie",
+      "contact": "Je gegevens"
+    },
+    "stepIntro": {
+      "property": "Vertel ons kort om welk pand het gaat.",
+      "situation": "Optioneel – zo kunnen we je beter helpen.",
+      "contact": "Hoe kunnen we je bereiken?"
+    },
+    "fields": {
+      "propertyType": {
+        "label": "Wat voor pand is het?"
+      },
+      "postcode": {
+        "label": "Postcode",
+        "placeholder": "1234 AB of 10115"
+      },
+      "city": {
+        "label": "Plaats"
+      },
+      "street": {
+        "label": "Straat en huisnummer",
+        "hint": "Optioneel"
+      },
+      "units": {
+        "label": "Aantal wooneenheden",
+        "hint": "Bij één woning vul je 1 in."
+      },
+      "rentalStatus": {
+        "label": "Is het pand nu verhuurd?"
+      },
+      "timeframe": {
+        "label": "Wanneer wil je verkopen?",
+        "placeholder": "Kies een moment"
+      },
+      "message": {
+        "label": "Wil je nog iets kwijt?",
+        "hint": "Bijvoorbeeld over de huurders, de staat van het pand of je vragen.",
+        "placeholder": "Typ hier je bericht (optioneel)"
+      },
+      "firstName": {
+        "label": "Voornaam"
+      },
+      "lastName": {
+        "label": "Achternaam"
+      },
+      "email": {
+        "label": "E-mailadres"
+      },
+      "phone": {
+        "label": "Telefoonnummer",
+        "hint": "Zo kunnen we je kort terugbellen."
+      },
+      "preferredContact": {
+        "label": "Hoe neem je liefst contact op?"
+      },
+      "name": {
+        "label": "Naam"
+      },
+      "contactPhone": {
+        "label": "Telefoonnummer",
+        "hint": "Optioneel"
+      },
+      "contactMessage": {
+        "label": "Je bericht"
+      }
+    },
+    "options": {
+      "propertyType": {
+        "apartment": "Appartement",
+        "house": "Eengezinswoning",
+        "multi_unit": "Complex / meerdere woningen",
+        "mixed_use": "Gemengd (wonen & winkel)"
+      },
+      "rentalStatus": {
+        "rented": "Volledig verhuurd",
+        "partly": "Deels verhuurd",
+        "vacant": "Leeg"
+      },
+      "timeframe": {
+        "asap": "Zo snel mogelijk",
+        "3m": "Binnen 3 maanden",
+        "6m_plus": "Over 6 maanden of later",
+        "exploring": "Ik oriënteer me nog"
+      },
+      "preferredContact": {
+        "phone": "Telefonisch",
+        "email": "Per e-mail"
+      }
+    },
+    "consent": "Ik ga akkoord met de <link>privacyverklaring</link> en vind het goed dat Huurbaken contact met mij opneemt.",
+    "privacyNote": "Gratis en vrijblijvend. We delen je gegevens nooit.",
+    "actions": {
+      "next": "Volgende stap",
+      "back": "Vorige",
+      "submit": "Verstuur aanvraag",
+      "sending": "Bezig met versturen…",
+      "sendMessage": "Verstuur bericht"
+    },
+    "banner": {
+      "server": "Er ging iets mis bij het versturen. Je gegevens staan nog in het formulier – probeer het opnieuw of bel ons op {phone}.",
+      "rate_limited": "Je hebt het formulier net al een paar keer verstuurd. Probeer het over een paar minuten opnieuw of bel ons op {phone}."
+    },
+    "errors": {
+      "required": "Dit veld is verplicht.",
+      "tooLong": "Deze invoer is te lang.",
+      "postcode": "Vul een geldige postcode in, bijvoorbeeld 1234 AB of 10115.",
+      "phone": "Vul een geldig telefoonnummer in, bijvoorbeeld 06 12345678.",
+      "email": "Vul een geldig e-mailadres in.",
+      "consent": "Geef toestemming zodat we contact met je kunnen opnemen.",
+      "units": "Vul een aantal tussen 1 en 500 in.",
+      "propertyType": "Kies het type pand.",
+      "rentalStatus": "Kies of het pand verhuurd is.",
+      "messageTooShort": "Schrijf een bericht van minimaal 10 tekens.",
+      "messageTooLong": "Je bericht mag maximaal 1000 tekens zijn."
+    },
+    "errorSummary": "Controleer de gemarkeerde velden.",
+    "contactSent": "Bedankt! We hebben je bericht ontvangen en reageren binnen één werkdag."
+  },
+  "quickForm": {
+    "title": "Wat is je woning waard?",
+    "subtitle": "Ontvang binnen 48 uur een vrijblijvend bod.",
+    "postcode": "Postcode van het pand",
+    "type": "Type pand",
+    "typePlaceholder": "Kies het type",
+    "submit": "Bod aanvragen"
   }
 }
