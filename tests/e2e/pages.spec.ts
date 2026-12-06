@@ -91,6 +91,9 @@ for (const locale of ['nl', 'en'] as const) {
       await expect(page.locator('html')).toHaveAttribute('lang', locale);
       await expect(page.locator('h1')).toHaveCount(1);
       await expect(page.locator('main a[data-cta]')).toHaveAttribute('href', OFFER[locale]);
+      // Next renders the layout default title on notFound(); one valid <title>, branded.
+      await expect(page.locator('head title')).toHaveCount(1);
+      await expect(page).toHaveTitle(/Huurbaken/);
     });
   });
 }

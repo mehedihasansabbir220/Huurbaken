@@ -3,7 +3,11 @@ import type { AppPathname } from '@/i18n/routing';
 /** Company data. All of it is fictional test data for the Marstark challenge. */
 export const site = {
   name: 'Huurbaken',
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000',
+  // NEXT_PUBLIC_SITE_URL wins; on Netlify the built-in URL (primary site address) is the fallback.
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? process.env.URL ?? 'http://localhost:3000').replace(
+    /\/$/,
+    '',
+  ),
   phone: '+49 30 1234 5678',
   phoneHref: 'tel:+493012345678',
   email: 'hallo@huurbaken.example',

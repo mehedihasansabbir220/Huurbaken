@@ -5,6 +5,11 @@ import { PageHero } from '@/components/common/PageHero';
 import { Section } from '@/components/common/Section';
 import { ContactForm } from '@/components/forms/ContactForm';
 import { site } from '@/lib/site';
+import { pageMetadata } from '@/lib/page-metadata';
+
+export function generateMetadata({ params }: PageProps<'/[locale]/contact'>) {
+  return pageMetadata(params, '/contact', 'contact');
+}
 
 export default async function Page({ params }: PageProps<'/[locale]/contact'>) {
   const { locale } = await params;
@@ -34,7 +39,7 @@ export default async function Page({ params }: PageProps<'/[locale]/contact'>) {
                   </span>
                   <div>
                     <dt className="text-small text-stone-500">{label}</dt>
-                    <dd className="font-semibold text-navy-900">
+                    <dd className="text-navy-900 font-semibold">
                       {href ? (
                         <a href={href} className="break-all hover:text-teal-600">
                           {value}

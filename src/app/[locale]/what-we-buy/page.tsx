@@ -8,6 +8,7 @@ import { SectionHeading } from '@/components/common/SectionHeading';
 import { CtaBand } from '@/components/sections/CtaBand';
 import { PropertyCards } from '@/components/sections/WhatWeBuy';
 import { Card } from '@/components/ui/card';
+import { pageMetadata } from '@/lib/page-metadata';
 
 const SITUATIONS = [
   { key: 'inherited', Icon: HeartHandshake },
@@ -17,6 +18,10 @@ const SITUATIONS = [
   { key: 'portfolio', Icon: Building2 },
   { key: 'repairs', Icon: Hammer },
 ] as const;
+
+export function generateMetadata({ params }: PageProps<'/[locale]/what-we-buy'>) {
+  return pageMetadata(params, '/what-we-buy', 'whatWeBuy');
+}
 
 export default async function Page({ params }: PageProps<'/[locale]/what-we-buy'>) {
   const { locale } = await params;
@@ -40,11 +45,11 @@ export default async function Page({ params }: PageProps<'/[locale]/what-we-buy'
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 md:mt-12 lg:grid-cols-3 lg:gap-6">
             {SITUATIONS.map(({ key, Icon }) => (
               <li key={key}>
-                <Card className="h-full gap-0 rounded-lg p-6 text-body ring-mist lg:p-8">
+                <Card className="text-body ring-mist h-full gap-0 rounded-lg p-6 lg:p-8">
                   <span className="grid size-12 place-items-center rounded-full bg-teal-600/10">
                     <Icon aria-hidden className="size-6 text-teal-600" strokeWidth={1.75} />
                   </span>
-                  <h3 className="mt-5 text-h4">{t(`situations.items.${key}.title`)}</h3>
+                  <h3 className="text-h4 mt-5">{t(`situations.items.${key}.title`)}</h3>
                   <p className="mt-2 text-stone-500">{t(`situations.items.${key}.text`)}</p>
                 </Card>
               </li>
@@ -55,7 +60,10 @@ export default async function Page({ params }: PageProps<'/[locale]/what-we-buy'
       <Section tone="white">
         <Container className="grid gap-8 lg:grid-cols-12 lg:gap-16">
           <SectionHeading className="lg:col-span-5" title={t('conditions.title')} />
-          <CheckList items={conditions.map((k) => t(`conditions.items.${k}`))} className="gap-4 lg:col-span-7" />
+          <CheckList
+            items={conditions.map((k) => t(`conditions.items.${k}`))}
+            className="gap-4 lg:col-span-7"
+          />
         </Container>
       </Section>
       <CtaBand />
